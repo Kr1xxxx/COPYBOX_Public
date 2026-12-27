@@ -8,12 +8,7 @@ that encrypts it, D-038/D-040) and 图片 (images to copy, D-017).
 
 ## Working on this repository
 
-New developers and AI agents: read [`AGENTS.md`](AGENTS.md), then [`docs/HANDOFF.md`](docs/HANDOFF.md)
-(status and task board) and [`docs/DECISIONS.md`](docs/DECISIONS.md) (product decisions already made).
-The workflow is in [`CONTRIBUTING.md`](CONTRIBUTING.md).
-
-Claude sessions: ponytail starts at `full` and `.claude/settings.json` is not changed (Claude cannot edit it).
-Switch to `/ponytail lite` at the start of a code task and run `/ponytail-review` before merging. If this setup changes, update this note in README and AGENTS.md.
+This repository is frozen at 2.61 and takes no new work: see [`AGENTS.md`](AGENTS.md).
 
 ## Run locally
 
